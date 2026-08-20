@@ -1,0 +1,16 @@
+﻿Table,Field,Description,Data_Type
+employees_compensation,Employee_ID,Unique employee identifier,Text
+employees_compensation,Base_Salary,Current annual fixed salary in EUR,Whole number
+employees_compensation,Variable_Pay,Annual variable compensation in EUR,Whole number
+employees_compensation,Benefits_Cost,Estimated annual benefits cost in EUR,Whole number
+employees_compensation,Compa_Ratio,Base salary divided by salary band midpoint,Decimal number
+employees_compensation,Compa_Ratio_Group,Employee compensation positioning segment,Text
+employees_compensation,Proposed_Increase_Percentage,Proposed salary increase for the simulation,Decimal / Percentage
+employees_compensation,Salary_Review_Cost,Additional annual cost caused by proposed increase,Whole number
+employees_compensation,Equity_Risk,Flag for high-performing employees with low compa-ratio,Text
+salary_bands,Band_ID,Unique key for each location and job-level salary band,Text
+salary_bands,Band_Min,Minimum salary of the band,Whole number
+salary_bands,Band_Mid,Midpoint salary of the band,Whole number
+salary_bands,Band_Max,Maximum salary of the band,Whole number
+salary_review_guidelines,Recommended_Increase_Percentage,Recommended increase based on performance and compa-ratio group,Decimal / Percentage
+calendar,Date,Unique calendar date,Date
